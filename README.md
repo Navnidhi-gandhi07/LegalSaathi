@@ -1,6 +1,6 @@
-# NyayaSetu: Multilingual Legal R-RAG Bot
+#LegalSathi: Multilingual Legal R-RAG Bot
 
-NyayaSetu ("Justice Bridge") is an AI-powered legal assistant designed to explain complex Indian laws to citizens in their native language (English, Hindi, Punjabi, etc.).
+LegalSathi ("Justice Bridge") is an AI-powered legal assistant designed to explain complex Indian laws to citizens in their native language (English, Hindi, Punjabi, etc.).
 
 It utilizes a Retrieval-Augmented Generation (RAG) pipeline with a specialized Retriever-Reranker architecture to ensure high accuracy when citing legal sections (e.g., Motor Vehicles Act, BNS, Consumer Rights).
 
@@ -34,18 +34,18 @@ nyayasetu-rag-bot/
 
 Clone the repository:
 
-git clone [https://github.com/your-username/nyayasetu.git](https://github.com/your-username/nyayasetu.git)
-cd nyayasetu
+git clone [https://github.com/your-username/LegalSaathi.git](https://github.com/your-username/LegalSaathi.git)
+cd LegalSaathi
 
 Install dependencies:
 
 pip install -r requirements.txt
-
+(optional if GPU not available )----------------------------------
 Setup API Key:
 Create a file named .env in the root folder and add your Hugging Face token:
 
 HF_TOKEN=hf_your_secret_token_here
-
+-----------------------------------------------
 Add Documents:
 Place your legal PDF documents (e.g., Consumer_Act.pdf, Motor_Vehicles.pdf) inside the database/ folder.
 
@@ -79,4 +79,4 @@ Reranking (Top-5 -> Top-3) using Cross-Encoder.
 
 Generation: LLM receives context + query to generate a legal explanation.
 
-Disclaimer: NyayaSetu is an AI assistant. Always consult a professional lawyer for official legal counsel.
+Disclaimer: LegalSaathi is an AI assistant. Always consult a professional lawyer for official legal counsel.
